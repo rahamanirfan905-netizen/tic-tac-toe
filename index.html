@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe Meme Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-panel" aria-labelledby="game-title">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Meme mode</p>
+            <h1 id="game-title">Tic Tac Toe</h1>
+          </div>
+          <button class="icon-button" id="resetButton" type="button" aria-label="Restart game" title="Restart">
+            <span aria-hidden="true">↻</span>
+          </button>
+        </div>
+
+        <div class="status-row" aria-live="polite">
+          <div>
+            <span class="label">Turn</span>
+            <strong id="turnLabel">You</strong>
+          </div>
+          <div>
+            <span class="label">Score</span>
+            <strong><span id="playerScore">0</span> - <span id="botScore">0</span></strong>
+          </div>
+        </div>
+
+        <div class="board" id="board" role="grid" aria-label="Tic tac toe board">
+          <button class="cell" type="button" role="gridcell" aria-label="Top left square"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Top middle square"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Top right square"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Middle left square"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Middle square"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Middle right square"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Bottom left square"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Bottom middle square"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Bottom right square"></button>
+        </div>
+
+        <p class="message" id="message">You are X. The bot is O.</p>
+      </section>
+
+      <aside class="meme-panel" aria-labelledby="meme-title">
+        <div class="meme-header">
+          <div>
+            <p class="eyebrow">Loss reaction</p>
+            <h2 id="meme-title">Meme feed</h2>
+          </div>
+          <button class="text-button" id="newMemeButton" type="button">New meme</button>
+        </div>
+
+        <div class="meme-frame" id="memeFrame">
+          <div class="empty-meme" id="emptyMeme">
+            <span>Play a round.</span>
+          </div>
+          <img id="memeImage" alt="" hidden />
+        </div>
+        <p class="meme-caption" id="memeCaption">If the bot beats you, the internet gets the last word.</p>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
